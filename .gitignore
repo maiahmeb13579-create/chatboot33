@@ -6,3 +6,7 @@ coverage/
 *.log
 .env*
 !.env.example
+
+mydata.db
+mydata.db-shm
+mydata.db-wal
